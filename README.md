@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://i.pinimg.com/originals/fc/16/87/fc1687241e0c4bf3d58f95f33d752635.gif" alt="Banner" width="100%">
-</p>
-
 <h1 align="center">Hi, I'm Aliza Yasser.</h1>
 
 <p align="center">
